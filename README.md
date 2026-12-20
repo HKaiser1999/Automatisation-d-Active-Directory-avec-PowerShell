@@ -1,2 +1,2 @@
 # Automatisation-d-Active-Directory-avec-PowerShell
-PowerShell automation of Active Directory user and group management, covering account provisioning, role-based access control, bulk updates, secure offboarding, and audit reporting through CSV-driven workflows and robust error handling.
+Automatisation de la gestion des utilisateurs et des groupes Active Directory avec PowerShell : création de comptes, attribution des accès par rôles, mises à jour en masse, désactivation sécurisée des comptes et génération de rapports d’audit via des fichiers CSV.
